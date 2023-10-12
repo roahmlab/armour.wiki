@@ -1,7 +1,0 @@
-[hard-1.webm](https://github.com/roahmlab/armour/assets/41474684/7031a1e2-6446-4d55-a9b2-3bb5eb2b891e)
-[hard-2.webm](https://github.com/roahmlab/armour/assets/41474684/f230fcf4-e13d-4f1e-afd8-ddf3aa3114c7)
-[hard-3.webm](https://github.com/roahmlab/armour/assets/41474684/d6165909-a548-47fe-95af-b09db3881dd0)
-[hard-4.webm](https://github.com/roahmlab/armour/assets/41474684/b9603a13-b636-4e02-bf15-6fbda4ed8135)
-[hard-5.webm](https://github.com/roahmlab/armour/assets/41474684/29ec6a9d-8b7c-4272-b0d0-602171f2f784)
-[hard-6.webm](https://github.com/roahmlab/armour/assets/41474684/534d3208-c09a-49c8-b1c8-cbb095bf6f32)
-[hard-7.webm](https://github.com/roahmlab/armour/assets/41474684/ad6ccf2f-83c9-4d28-bd00-34ace4fdc385)
